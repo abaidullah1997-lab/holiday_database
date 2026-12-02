@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 2,
+  "revision": 3,
   "calendars": {
     "ES": {
       "2026": {
@@ -91,7 +91,8 @@
             "id": "stephen"
           }
         ],
-        "source": "https://guia.barcelona.cat/es/detall/festes-estatals-i-autonomiques-a-catalunya-i-locals-a-barcelona-al-2026_99400735671.html",
+        "source": "https://guia.barcelona.cat/es/detall/festes
+-estatals-i-autonomiques-a-catalunya-i-locals-a-barcelona-al-2026_99400735671.html",
         "verified_on": "2026-12-02"
       },
       "2027": {
@@ -182,13 +183,14 @@
             "id": "constitution"
           }
         ],
-        "source": "https://guia.barcelona.cat/es/detall/festes-estatals-i-autonomiques-a-catalunya-i-locals-a-barcelona-al-2027_99400777767.html",
+        "source": "https://guia.barcelona.cat/es/detall/festes
+-estatals-i-autonomiques-a-catalunya-i-locals-a-barcelona-al-2027_99400777767.html",
         "verified_on": "2026-12-02"
       }
     },
     "PK": {
       "2026": {
-        "status": "legacy_pending_review",
+        "status": "confirmed",
         "holidays": [
           {
             "month": 2,
@@ -239,6 +241,12 @@
             "id": "adha"
           },
           {
+            "month": 5,
+            "day": 28,
+            "type": 0,
+            "id": "takbeer"
+          },
+          {
             "month": 6,
             "day": 25,
             "type": 0,
@@ -274,12 +282,14 @@
             "type": 0,
             "id": "quaid"
           }
-        ]
+        ],
+        "source": "https://www.cabinet.gov.pk/Detail/OTE2ODBiYmItZmI0MS00NDAwLWE5NGUtYmE1MGVjYzllMzAz",
+        "verified_on": "2026-12-02"
       }
     },
     "IN": {
       "2026": {
-        "status": "legacy_pending_review",
+        "status": "confirmed",
         "holidays": [
           {
             "month": 1,
@@ -374,6 +384,117 @@
           {
             "month": 11,
             "day": 24,
+            "type": 0,
+            "id": "nanak"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ],
+        "source": "https://nhsrcindia.org/sites/default/files/Holidays_year_2026.pdf",
+        "verified_on": "2026-12-02"
+      },
+      "2027": {
+        "status": "confirmed",
+        "source": "https://dtf.in/wp-content/files/DoPT_O.M._dated_16.07.2026__Holidays_to_be_observed_in_Central_Government_Offices_during_the_year_2027_-_reg...PDF",
+        "verified_on": "2026-12-02",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 3,
+            "day": 10,
+            "type": 0,
+            "id": "fitr"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "holi"
+          },
+          {
+            "month": 3,
+            "day": 26,
+            "type": 0,
+            "id": "good"
+          },
+          {
+            "month": 4,
+            "day": 15,
+            "type": 0,
+            "id": "ram"
+          },
+          {
+            "month": 4,
+            "day": 19,
+            "type": 0,
+            "id": "mahavir"
+          },
+          {
+            "month": 5,
+            "day": 17,
+            "type": 0,
+            "id": "adha"
+          },
+          {
+            "month": 5,
+            "day": 20,
+            "type": 0,
+            "id": "buddha"
+          },
+          {
+            "month": 6,
+            "day": 16,
+            "type": 0,
+            "id": "ashura"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "milad"
+          },
+          {
+            "month": 8,
+            "day": 25,
+            "type": 0,
+            "id": "janma"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          },
+          {
+            "month": 10,
+            "day": 9,
+            "type": 0,
+            "id": "dussehra"
+          },
+          {
+            "month": 10,
+            "day": 29,
+            "type": 0,
+            "id": "diwali"
+          },
+          {
+            "month": 11,
+            "day": 14,
             "type": 0,
             "id": "nanak"
           },
