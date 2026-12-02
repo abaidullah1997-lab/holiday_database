@@ -1,0 +1,14 @@
+name: Validate holiday database
+on:
+  push:
+    paths: ['holidays.json', 'holiday_previews.json', 'scripts/validate_calendars.py', '.github/workflows/validate.yml']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/validate_calendars.py

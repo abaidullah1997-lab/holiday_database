@@ -14,6 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - name: Validate calendar files
+        run: python3 scripts/validate_calendars.py
       - name: Check official source pages
         run: python3 scripts/check_sources.py
       - name: Save source fingerprints
