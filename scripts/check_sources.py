@@ -10,7 +10,7 @@ class Extract(HTMLParser):
   if t in ('script','style') and self.skip:self.skip-=1
  def handle_data(self,d):
   if not self.skip:self.parts.append(' '.join(d.split()))
-sources=json.loads(pathlib.Path('sources.json').read_text()); state=pathlib.Path('source_state.json'); old=json.loads(state.read_text()) if state.exists() else {}; new=dict(old); notices=[]
+sources=json.loads(pathlib.Path('sources.json').read_text()); state=pathlib.Path('source_state.json'); old=json.loads(state.read_text()) if state.exists() else {}; new=dict(old); notices=[]; health={}; today=datetime.datetime.now(datetime.timezone.utc).isoformat()
 for name,url in sources.items():
  try:
   req=urllib.request.Request(url,headers={'User-Agent':'HolidayCalendarMonitor/1.0'})
@@ -21,7 +21,11 @@ for name,url in sources.items():
   digest=hashlib.sha256(content.encode()).hexdigest()
   if old.get(name)!=digest:notices.append(f'- {name}: page changed or first check — {url}')
   new[name]=digest
- except Exception as e:notices.append(f'- {name}: check failed ({type(e).__name__}) — {url}')
+  health[name]={"url":url,"checked_at":today,"status":"reachable","changed":old.get(name)!=digest}
+ except Exception as e:
+  health[name]={"url":url,"checked_at":today,"status":"failed","error":str(e)}
+  notices.append(f'- {name}: check failed ({type(e).__name__}: {e}) — {url}')
+pathlib.Path('source_health.json').write_text(json.dumps(health,indent=2)+'\n')
 state.write_text(json.dumps(new,indent=2,sort_keys=True)+'\n')
 pathlib.Path('review.txt').write_text('\n'.join(notices))
 print('\n'.join(notices) or 'No page changes detected')
