@@ -1,0 +1,3210 @@
+{
+  "schema_version": 1,
+  "warning": "Fixed-date candidates only; not official work holidays. Observance, substitutions and movable holidays require official confirmation.",
+  "calendars": {
+    "ES": {
+      "2025": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2026": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2027": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2028": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2029": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2030": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2031": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2032": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2033": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2034": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2035": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2036": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2037": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2038": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2039": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2040": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2041": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2042": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2043": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2044": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2045": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2046": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2047": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2048": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2049": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      },
+      "2050": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      }
+    },
+    "PK": {
+      "2025": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2026": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2027": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2028": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2029": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2030": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2031": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2032": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2033": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2034": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2035": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2036": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2037": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2038": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2039": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2040": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2041": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2042": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2043": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2044": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2045": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2046": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2047": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2048": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2049": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      },
+      "2050": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      }
+    },
+    "IN": {
+      "2025": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2026": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2027": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2028": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2029": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2030": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2031": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2032": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2033": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2034": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2035": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2036": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2037": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2038": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2039": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2040": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2041": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2042": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2043": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2044": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2045": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2046": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2047": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2048": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2049": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      },
+      "2050": {
+        "status": "unverified_fixed_date_preview",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          }
+        ]
+      }
+    }
+  }
+}
