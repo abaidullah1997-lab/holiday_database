@@ -1,0 +1,32 @@
+{
+  "Spain BOE": {
+    "url": "https://www.boe.es/",
+    "checked_at": "2026-12-02T13:05:25.146578+00:00",
+    "status": "reachable",
+    "changed": false
+  },
+  "Catalonia": {
+    "url": "https://treball.gencat.cat/ca/ambits/relacions_laborals/ci/calendari_laboral/",
+    "checked_at": "2026-12-02T13:05:25.146578+00:00",
+    "status": "reachable",
+    "changed": true
+  },
+  "Barcelona": {
+    "url": "https://seuelectronica.ajuntament.barcelona.cat/es/calendario-y-hora-oficiales",
+    "checked_at": "2026-12-02T13:05:25.146578+00:00",
+    "status": "reachable",
+    "changed": false
+  },
+  "Pakistan Cabinet Division": {
+    "url": "https://cabinet.gov.pk/",
+    "checked_at": "2026-12-02T13:05:25.146578+00:00",
+    "status": "reachable",
+    "changed": true
+  },
+  "India central government": {
+    "url": "https://cgca.gov.in/ccadl/list-of-holiday",
+    "checked_at": "2026-12-02T13:05:25.146578+00:00",
+    "status": "reachable",
+    "changed": false
+  }
+}
