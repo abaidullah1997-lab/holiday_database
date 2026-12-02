@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "revision": 1,
+  "calendars": {
+    "ES": {
+      "2026": {
+        "status": "legacy_pending_review",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          },
+          {
+            "month": 4,
+            "day": 3,
+            "type": 0,
+            "id": "good"
+          },
+          {
+            "month": 4,
+            "day": 6,
+            "type": 1,
+            "id": "easter"
+          },
+          {
+            "month": 5,
+            "day": 25,
+            "type": 2,
+            "id": "pent"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "assumption"
+          },
+          {
+            "month": 12,
+            "day": 26,
+            "type": 1,
+            "id": "stephen"
+          }
+        ]
+      },
+      "2027": {
+        "status": "legacy_pending_review",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 1,
+            "type": 0,
+            "id": "new"
+          },
+          {
+            "month": 1,
+            "day": 6,
+            "type": 0,
+            "id": "kings"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 6,
+            "day": 24,
+            "type": 1,
+            "id": "john"
+          },
+          {
+            "month": 9,
+            "day": 11,
+            "type": 1,
+            "id": "diada"
+          },
+          {
+            "month": 9,
+            "day": 24,
+            "type": 2,
+            "id": "merce"
+          },
+          {
+            "month": 10,
+            "day": 12,
+            "type": 0,
+            "id": "spain"
+          },
+          {
+            "month": 12,
+            "day": 8,
+            "type": 0,
+            "id": "immaculate"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          },
+          {
+            "month": 3,
+            "day": 26,
+            "type": 0,
+            "id": "good"
+          },
+          {
+            "month": 3,
+            "day": 29,
+            "type": 1,
+            "id": "easter"
+          },
+          {
+            "month": 5,
+            "day": 17,
+            "type": 2,
+            "id": "pent"
+          },
+          {
+            "month": 11,
+            "day": 1,
+            "type": 0,
+            "id": "saints"
+          },
+          {
+            "month": 12,
+            "day": 6,
+            "type": 0,
+            "id": "constitution"
+          }
+        ]
+      }
+    },
+    "PK": {
+      "2026": {
+        "status": "legacy_pending_review",
+        "holidays": [
+          {
+            "month": 2,
+            "day": 5,
+            "type": 0,
+            "id": "kashmir"
+          },
+          {
+            "month": 3,
+            "day": 20,
+            "type": 0,
+            "id": "fitr"
+          },
+          {
+            "month": 3,
+            "day": 21,
+            "type": 0,
+            "id": "fitr"
+          },
+          {
+            "month": 3,
+            "day": 23,
+            "type": 0,
+            "id": "pakday"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "labour"
+          },
+          {
+            "month": 5,
+            "day": 26,
+            "type": 0,
+            "id": "adha"
+          },
+          {
+            "month": 5,
+            "day": 27,
+            "type": 0,
+            "id": "adha"
+          },
+          {
+            "month": 5,
+            "day": 28,
+            "type": 0,
+            "id": "adha"
+          },
+          {
+            "month": 6,
+            "day": 25,
+            "type": 0,
+            "id": "ashura"
+          },
+          {
+            "month": 6,
+            "day": 26,
+            "type": 0,
+            "id": "ashura"
+          },
+          {
+            "month": 8,
+            "day": 14,
+            "type": 0,
+            "id": "pkind"
+          },
+          {
+            "month": 8,
+            "day": 26,
+            "type": 0,
+            "id": "milad"
+          },
+          {
+            "month": 11,
+            "day": 9,
+            "type": 0,
+            "id": "iqbal"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "quaid"
+          }
+        ]
+      }
+    },
+    "IN": {
+      "2026": {
+        "status": "legacy_pending_review",
+        "holidays": [
+          {
+            "month": 1,
+            "day": 26,
+            "type": 0,
+            "id": "republic"
+          },
+          {
+            "month": 3,
+            "day": 4,
+            "type": 0,
+            "id": "holi"
+          },
+          {
+            "month": 3,
+            "day": 21,
+            "type": 0,
+            "id": "fitr"
+          },
+          {
+            "month": 3,
+            "day": 26,
+            "type": 0,
+            "id": "ram"
+          },
+          {
+            "month": 3,
+            "day": 31,
+            "type": 0,
+            "id": "mahavir"
+          },
+          {
+            "month": 4,
+            "day": 3,
+            "type": 0,
+            "id": "good"
+          },
+          {
+            "month": 5,
+            "day": 1,
+            "type": 0,
+            "id": "buddha"
+          },
+          {
+            "month": 5,
+            "day": 27,
+            "type": 0,
+            "id": "adha"
+          },
+          {
+            "month": 6,
+            "day": 26,
+            "type": 0,
+            "id": "ashura"
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "type": 0,
+            "id": "inind"
+          },
+          {
+            "month": 8,
+            "day": 26,
+            "type": 0,
+            "id": "milad"
+          },
+          {
+            "month": 9,
+            "day": 4,
+            "type": 0,
+            "id": "janma"
+          },
+          {
+            "month": 10,
+            "day": 2,
+            "type": 0,
+            "id": "gandhi"
+          },
+          {
+            "month": 10,
+            "day": 20,
+            "type": 0,
+            "id": "dussehra"
+          },
+          {
+            "month": 11,
+            "day": 8,
+            "type": 0,
+            "id": "diwali"
+          },
+          {
+            "month": 11,
+            "day": 24,
+            "type": 0,
+            "id": "nanak"
+          },
+          {
+            "month": 12,
+            "day": 25,
+            "type": 0,
+            "id": "christmas"
+          }
+        ]
+      }
+    }
+  }
+}
