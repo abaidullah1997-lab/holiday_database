@@ -1,31 +1,31 @@
 {
   "Spain BOE": {
     "url": "https://www.boe.es/",
-    "checked_at": "2026-12-13T19:44:49.034581+00:00",
-    "status": "failed",
-    "error": "<urlopen error timed out>"
-  },
-  "Catalonia": {
-    "url": "https://treball.gencat.cat/ca/ambits/relacions_laborals/ci/calendari_laboral/",
-    "checked_at": "2026-12-13T19:44:49.034581+00:00",
+    "checked_at": "2026-12-20T10:36:56.114329+00:00",
     "status": "reachable",
     "changed": false
   },
+  "Catalonia": {
+    "url": "https://treball.gencat.cat/ca/ambits/relacions_laborals/ci/calendari_laboral/",
+    "checked_at": "2026-12-20T10:36:56.114329+00:00",
+    "status": "reachable",
+    "changed": true
+  },
   "Barcelona": {
     "url": "https://seuelectronica.ajuntament.barcelona.cat/es/calendario-y-hora-oficiales",
-    "checked_at": "2026-12-13T19:44:49.034581+00:00",
+    "checked_at": "2026-12-20T10:36:56.114329+00:00",
     "status": "reachable",
     "changed": false
   },
   "Pakistan Cabinet Division": {
     "url": "https://www.cabinet.gov.pk/Detail/OTE2ODBiYmItZmI0MS00NDAwLWE5NGUtYmE1MGVjYzllMzAz",
-    "checked_at": "2026-12-13T19:44:49.034581+00:00",
+    "checked_at": "2026-12-20T10:36:56.114329+00:00",
     "status": "reachable",
     "changed": false
   },
   "India central government": {
     "url": "https://cgca.gov.in/ccadl/list-of-holiday",
-    "checked_at": "2026-12-13T19:44:49.034581+00:00",
+    "checked_at": "2026-12-20T10:36:56.114329+00:00",
     "status": "reachable",
     "changed": false
   }
